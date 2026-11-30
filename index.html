@@ -248,7 +248,8 @@
     .more-reviews[open] summary { display: none; }
 
     /* Online courses */
-    .ocards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .ocards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    @media (max-width: 960px) and (min-width: 761px) { .ocards { grid-template-columns: repeat(2, 1fr); } }
     .ocard { display: block; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; transition: transform .12s ease, border-color .12s ease; }
     .ocard:hover { transform: translateY(-2px); border-color: var(--orange); color: var(--ink); }
     .ocard img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
@@ -1405,7 +1406,7 @@
 <section id="online" class="alt">
   <div class="wrap">
     <div class="sec-head"><h2 data-zh="線上課程">Online Courses</h2><span class="aside" data-zh="Hahow 好學校">On Hahow</span></div>
-    <div class="learners"><b>1,000+</b><span data-zh="位學員報名我的線上課程，主題涵蓋程式設計、統計與 AI 輔助開發。">learners have enrolled in my online courses on programming, statistics, and AI-assisted development.</span></div>
+    <div class="learners"><b>1,000+</b><span data-zh="位學員報名我的線上課程，主題涵蓋程式設計、統計、AI 輔助開發與知識管理。">learners have enrolled in my online courses on programming, statistics, AI-assisted development, and knowledge management.</span></div>
     <div class="ocards">
       <a class="ocard" href="https://hahow.in/cr/ai-java-python" target="_blank" rel="noopener">
         <img src="images/courses/ai-java-python.jpg" alt="修改 AI 程式碼 course cover" loading="lazy" width="800" height="800">
@@ -1418,6 +1419,10 @@
       <a class="ocard" href="https://hahow.in/cr/rust-python" target="_blank" rel="noopener">
         <img src="images/courses/rust-python.jpg" alt="Python × Rust 高效實戰開發 course cover" loading="lazy" width="800" height="800">
         <div class="in"><div class="k">Python × Rust</div><h3 data-zh="Python × Rust 高效實戰開發">High-Performance Development with Python × Rust</h3><p data-zh="效能 × 安全 一次到位！">Performance and safety, all in one</p><span class="go" data-zh="前往課程 →">View course →</span></div>
+      </a>
+      <a class="ocard" href="https://hahow.in/cr/obsidian-learning" target="_blank" rel="noopener">
+        <img src="images/courses/obsidian-learning.jpg" alt="Obsidian 智慧大腦養成術 course cover" loading="lazy" width="800" height="800">
+        <div class="in"><div class="k">Obsidian</div><h3 data-zh="Obsidian 智慧大腦養成術">Building a Second Brain with Obsidian</h3><p data-zh="AI 時代的筆記革命 × 數位整理">Note-taking for the AI era × digital organization</p><span class="go" data-zh="前往課程 →">View course →</span></div>
       </a>
     </div>
   </div>
